@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OldByte - E-commerce Retro</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <h1>OldByte</h1>
+      <a href="#productos">Productos</a>
+      <a href="#registro">Registro</a>
+      <a href="#prompts">Prompts</a>
+    </nav>
+    <section>
+      <p class="tag">E-commerce creativo</p>
+      <h2>Comprá, vendé o intercambiá objetos retro y coleccionables</h2>
+      <p>Consolas antiguas, videojuegos clásicos, vinilos, cámaras analógicas y tecnología vintage en un solo lugar.</p>
+      <a class="btn" href="#productos">Explorar catálogo</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="productos" class="section">
+      <h2>Productos destacados</h2>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section id="registro" class="section card">
+      <h2>Registro principal: PRODUCTO_RETRO</h2>
+      <p>La clave elegida es <strong>id_producto</strong>, porque identifica de forma única cada publicación.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Campo</th><th>Tipo</th><th>Descripción</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>id_producto</td><td>Entero</td><td>Código único del producto</td></tr>
+            <tr><td>nombre_producto</td><td>Alfanumérico</td><td>Nombre del objeto retro</td></tr>
+            <tr><td>categoria</td><td>Alfanumérico</td><td>Consola, videojuego, vinilo, cámara, juguete</td></tr>
+            <tr><td>descripcion</td><td>Alfanumérico</td><td>Detalle del producto</td></tr>
+            <tr><td>anio_origen</td><td>Entero</td><td>Año aproximado de fabricación</td></tr>
+            <tr><td>estado</td><td>Alfanumérico</td><td>Nuevo, usado, restaurado o colección</td></tr>
+            <tr><td>precio</td><td>Real</td><td>Valor de venta del producto</td></tr>
+            <tr><td>disponible</td><td>Lógico</td><td>Indica si está disponible</td></tr>
+            <tr><td>id_vendedor</td><td>Entero</td><td>Código del usuario vendedor</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="prompts" class="section">
+      <h2>Prompts utilizados</h2>
+      <ol class="prompts">
+        <li>Necesito diseñar una aplicación de e-Commerce creativa para una actividad universitaria. La app no debe ser una tienda convencional. Dame ideas originales y explicame brevemente cada una.</li>
+        <li>Elegí la idea RetroVerse, una tienda digital de objetos retro, vintage y coleccionables. Diseñá un registro principal para los productos ofrecidos, indicando nombre de cada campo, tipo de dato esperado y descripción.</li>
+        <li>A partir del registro principal de RetroVerse, identificá cuál debería ser la clave del registro y justificá por qué esa clave es adecuada.</li>
+        <li>Ayudame a redactar una breve reflexión de 5 a 10 líneas sobre cómo la Inteligencia Artificial ayudó en el diseño del e-Commerce y del registro principal.</li>
+      </ol>
+    </section>
+
+    <section class="section card">
+      <h2>Reflexión</h2>
+      <p>La Inteligencia Artificial me ayudó a organizar mejor la idea inicial del e-Commerce y a transformarla en una propuesta clara. También permitió identificar qué datos eran importantes para representar cada producto dentro de la aplicación. A partir de las respuestas obtenidas, pude definir un registro principal coherente con la temática elegida y seleccionar una clave adecuada. Además, la IA facilitó la redacción y permitió revisar alternativas antes de elegir el diseño final.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>RetroVerse · Actividad Formativa N.º 2</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
